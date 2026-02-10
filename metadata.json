@@ -1,0 +1,7 @@
+{
+  "name": "Copy of HSK 1-2 Bilingual Voiceover Creator",
+  "description": "A professional tool for creating Chinese-Vietnamese bilingual voice-over scripts and audio for HSK 1-2 learners, featuring automated script generation and high-quality TTS playback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
